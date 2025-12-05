@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "775594666140",
+    "project_id": "imagegallerymanager",
+    "storage_bucket": "imagegallerymanager.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:775594666140:android:553f5c5d86bfcace252559",
+        "android_client_info": {
+          "package_name": "com.example.imagegallery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAS_t5VFbDQ5mnNq2qIS3KD5bQsW-w0jQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
